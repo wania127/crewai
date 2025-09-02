@@ -1,0 +1,12 @@
+[project]
+name = "new"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.6",
+    "langchain-community>=0.3.14",
+    "langchain-core>=0.3.28",
+    "langchain-google-genai>=2.0.7",
+]
